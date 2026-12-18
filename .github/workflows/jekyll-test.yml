@@ -1,0 +1,33 @@
+name: Jekyll Build Test
+
+on:
+  push:
+    branches:
+      - jekyll-redesign
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Build Jekyll website
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: .
+          destination: ./_site
+
+      - name: Save built website
+        uses: actions/upload-artifact@v7
+        with:
+          name: website-preview
+          path: _site/
+          retention-days: 7
