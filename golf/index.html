@@ -1,0 +1,9 @@
+---
+layout: default
+title: Golf
+nav_id: golf
+permalink: /golf/
+description: Golf trip archives and itineraries.
+---
+<section class="site-intro page-intro"><p class="site-kicker">Beyond the desk</p><h1>Golf.</h1><p>A place for golf trips, tee times and memories from the course.</p></section>
+<section class="content-section"><p class="site-kicker">Trip archive · March 20–25, 2024</p><h2>Myrtle Beach</h2><p class="muted">The original planned tee times, preserved as a historical itinerary.</p><div class="trip-grid">{% for round in site.data.golf.itinerary %}<article class="trip-card"><h3><a href="{{ round.course_url | escape }}">{{ round.day | escape }} ↗</a></h3><ul class="clean-list">{% for time in round.times %}<li>{{ time | escape }}</li>{% endfor %}</ul></article>{% endfor %}</div><p class="resource-links"><a class="outline-link" href="{{ site.data.golf.published_sheet | escape }}">View archived trip spreadsheet ↗</a><a href="{{ site.data.golf.sheet | escape }}">Open Google Sheet ↗</a></p></section>

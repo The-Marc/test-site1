@@ -1,0 +1,15 @@
+- id: home
+  title: Home
+  url: /
+- id: hireme
+  title: Hire Me
+  url: /hireme/
+- id: golf
+  title: Golf
+  url: /golf/
+- id: payme
+  title: Pay Me
+  url: /payme/
+- id: embi
+  title: EmBi
+  url: /embi/

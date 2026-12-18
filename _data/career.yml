@@ -1,0 +1,59 @@
+certifications:
+- CompTIA CySA+ - In Progress est 2026
+- CompTIA Security+ - April 2025
+- Google Cybersecurity Certificate - Dec 2024
+- ITIL 4 Foundation Certificate in IT Service Management - Sept 2024
+experience:
+- organization: State IT Services
+  role: Process Analyst - ITS Operations Center - Major Incident
+  dates: Dec 2023 - Present
+  details:
+  - Create reports to collect and analyze Incident, Change, and Problem data to suggest
+    modifications in processes and procedures to reallocate resources for higher efficiencies
+    within ITS resolver teams, including process documentation and writing.
+  - Examined and resolved ITSM incidents and requests that breached SLOs to find process
+    issues.
+  - Team took ownership of unmanaged ITSM objects such as locations, managed documents,
+    groups, users, and companies to create new processes and procedures, including
+    resolving requests for these items.
+  - Utilize Excel, Cube databases, PowerBI, and other applications to analyze and
+    visualize data for presentation to state and ITS executives.
+  - Helped create the foundations for the brand-new ITS Operations Center including
+    the framework for a 24/365 monitoring and resolving team for the state.
+  - 'Completed a full ITSM database audit for locations: communicated with state agency
+    IT directors to validate information, implemented an action plan, and developed
+    processes for maintaining database information for all ITS-supported locations
+    in the state.'
+- organization: Small IT Company
+  role: Project Manager and Lead IT Technician
+  dates: MAY 2022 - CURRENT (Part-time since DEC 2023)
+  details:
+  - On-site technical support for various offices and locations including every event
+    at a local 17k+ seat arena and a convention center.
+  - Implemented MFA and RMM software to all computers for a local arena and a convention
+    center to enhance system security, reduce unauthorized access, and for maintenance.
+  - Managed and led an 8-person team in prototyping, designing, and installing custom
+    digital signs for a $300,000+ upgrade to arena with a fast, 10-week turnaround.
+  - Configured, maintained, and troubleshot incidents with enterprise-level network
+    devices such as routers, switches, wireless controllers, firewalls, and security
+    camera systems.
+  - Programmed and installed Linux-based digital signs running proprietary code for
+    various local businesses including theaters, convention center, arena, restaurants,
+    offices, and firehouses.
+  - Managed ongoing projects and scheduling with other technicians, ownership, and
+    clients.
+- organization: Civil Engineering Company
+  role: Drafting Technician
+  dates: MAY 2016 - AUGUST 2017, FEBRUARY 2019 - MARCH 2020
+  details:
+  - Worked with civil engineers to transform design ideas and specs from the client
+    into digital plans and renderings before hard deadlines to help ensure on-time
+    project delivery.
+  - Drafted and revised technical drawings using AutoCAD and Civil 3D software to
+    convert legacy drawings into digital drawings for modern redesigns of buildings
+    and water/wastewater systems.
+- organization: Restaurant Customer Service
+  role: Various Positions
+  dates: JULY 2012 - AUGUST 2023
+  details:
+  - Managed training, scheduling, and operations; provided technical and POS support.

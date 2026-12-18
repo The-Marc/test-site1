@@ -1,0 +1,10 @@
+---
+layout: default
+title: Pay Me
+nav_id: payme
+permalink: /payme/
+description: Venmo payment link and QR code.
+---
+<section class="site-intro page-intro"><p class="site-kicker">Payment links</p><h1>Pay Me.</h1><p>For splitting bills or paying me back.</p></section>
+<section class="content-section payment-section"><div><h2>Venmo</h2><p class="muted">{{ site.data.payment.venmo_handle | escape }}</p><p><a class="outline-link" href="{{ site.data.payment.venmo_url | escape }}">Open Venmo ↗</a></p></div><a href="{{ site.data.payment.venmo_url | escape }}" class="qr-link"><img width="240" height="240" src="{{ '/assets/images/venmo-qr.png' | relative_url }}" alt="Venmo QR code for @MarcBoyer"></a></section>
+<section class="content-section"><p class="site-kicker">Trip archive · 2024</p><h2>Myrtle Beach trip expenses</h2><p class="muted">Original shared expense spreadsheet.</p><p><a class="outline-link" href="{{ site.data.payment.trip_expenses | escape }}">View archived expenses ↗</a></p></section>

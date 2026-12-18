@@ -1,0 +1,11 @@
+---
+layout: default
+title: Hire Me
+nav_id: hireme
+permalink: /hireme/
+description: Professional experience and certifications.
+---
+<section class="site-intro page-intro"><p class="site-kicker">Professional</p><h1>Hire Me.</h1><p>IT operations · Cybersecurity · Information technology</p></section>
+<p class="review-note">Career archive · Information carried over from the previous website; employment dates and certification status reflect that version, not a current résumé.</p>
+<section class="content-section"><h2>Certifications</h2><ul class="clean-list">{% for cert in site.data.career.certifications %}<li>{{ cert | escape }}</li>{% endfor %}</ul></section>
+<section class="content-section"><h2>Professional experience</h2><p class="muted">Details modified for privacy.</p>{% for job in site.data.career.experience %}<article class="experience"><p class="site-kicker">{{ job.organization | escape }}</p><h3>{{ job.role | escape }}</h3><p class="muted">{{ job.dates | escape }}</p><ul>{% for detail in job.details %}<li>{{ detail | escape }}</li>{% endfor %}</ul></article>{% endfor %}</section>

@@ -1,0 +1,23 @@
+trip: Myrtle Beach
+dates: March 20–25, 2024
+itinerary:
+- day: Thursday - Myrtle Beach National
+  course_url: https://www.myrtlebeachnational.com/
+  times:
+  - 7:50am - Kings North
+  - 2:14pm - West Course
+- day: Friday - TPC Myrtle Beach
+  course_url: https://www.tpcmyrtlebeach.com/
+  times:
+  - 1:00pm - TPC Myrtle Beach
+- day: Saturday - Sandpiper Bay Golf Club
+  course_url: https://sandpiperbaygolf.com
+  times:
+  - 8:16am - Piper Course
+  - 1:42pm - Bay Course
+- day: Sunday - World Tour Golf
+  course_url: https://theworldtourgolf.com/
+  times:
+  - 2:00pm - The Open 9 & The Championship 9
+published_sheet: https://docs.google.com/spreadsheets/d/e/2PACX-1vQcvia8_L89gO7QnnlzHUS2uGpZWPv6VABaWRYaQq6-xATRlGDhyiZxTw4Sar9JIe1fqXIA6P7sigZx/pubhtml?gid=0&single=true&widget=true&headers=false
+sheet: https://docs.google.com/spreadsheets/d/1pwWB-dzLBQDLauByqbiLu7Phn3ogAXe59I45fsUd8lY/edit?usp=sharing

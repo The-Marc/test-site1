@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="theme-color" content="#080808">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <title>{{ page.title | escape }}{% unless page.nav_id == 'home' %} | Marc Boyer{% endunless %}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  {% if page.nav_id == 'embi' %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/logos/embi-logo-black.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/embi.css' | relative_url }}">
+  {% endif %}
+</head>
+<body{% if page.nav_id == 'embi' %} class="embi-page"{% endif %}>
+  <a class="skip" href="#main">Skip to content</a>
+  {% include header.html %}
+  <main class="wrap" id="main">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  {% if page.nav_id == 'embi' %}<script src="{{ '/assets/js/embi.js' | relative_url }}"></script>{% endif %}
+</body>
+</html>
